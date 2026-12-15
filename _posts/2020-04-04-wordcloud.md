@@ -98,7 +98,7 @@ Result:
 
 
 
-Next was to try the mask the word clouds. I uploaded some google images of the country map to [photo2stencil.com](http://www.photo2stencil.com/) and obtained their .png files. Then, using ```pillow``` and ```numpy``` the mask was created. Some images would need to be preprocessed (e.g. background values setting to 255 or converting 3D image to 2D).
+Next was to try the mask the word clouds. I uploaded some google images of the country map to photo2stencil.com (which now points somewhere else but you can do the same on https://vayce.app/tools/stencil-maker/) and obtained their .png files. Then, using ```pillow``` and ```numpy``` the mask was created. Some images would need to be preprocessed (e.g. background values setting to 255 or converting 3D image to 2D).
 
 ```python
 from os import path
